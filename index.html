@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Workspace pembelajaran DFA dan NFA.">
+  <title>FSM Simulator</title><link rel="stylesheet" href="./src/ui/styles.css">
+</head>
+<body>
+  <header class="header"><div class="brand"><svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true"><circle cx="8" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 8L24 12L15 16Z" fill="currentColor"/><circle cx="32" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg><h1>FSM Simulator</h1></div><span class="context">Teori Bahasa dan Otomata / Workspace</span></header>
+  <main class="workspace">
+    <section class="panel editor" aria-labelledby="editor-title">
+      <h2 id="editor-title">01 Definisi mesin</h2><p class="helper">Tentukan lima komponen FSM.</p>
+      <fieldset><legend>Tipe mesin</legend><div class="type-options"><label><input type="radio" name="machine-type" value="DFA" checked> DFA</label><label><input type="radio" name="machine-type" value="NFA"> NFA</label></div></fieldset>
+      <label for="definition">Definisi FSM</label>
+      <textarea id="definition" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" aria-describedby="definition-feedback definition-errors" placeholder="Tulis #states, #initial, …"></textarea>
+      <details class="guide"><summary>Panduan sintaks (5 bagian)</summary><p>Gunakan lima header huruf kecil tepat sekali; urutan bebas. Satu anggota per baris. Nama state: huruf, angka, underscore ASCII (1–64 karakter); alfabet: satu huruf/angka ASCII per simbol. Case-sensitive. Spasi/tab di sekitar operator boleh. Baris kosong boleh. Tanpa komentar atau escaping.</p><p>DFA: tepat satu tujuan per pasangan state–simbol. NFA: pasangan absen = ∅, boleh banyak tujuan. RHS tidak boleh kosong. Q tidak kosong; initial tepat satu. F, Σ dan transisi boleh kosong jika sah. Transisi ε/$ tidak didukung.</p><div class="examples"><div><strong>DFA</strong><pre>#states
+q0
+q1
+#initial
+q0
+#accepting
+q1
+#alphabet
+0
+1
+#transitions
+q0:0&gt;q0
+q0:1&gt;q1
+q1:0&gt;q0
+q1:1&gt;q1</pre></div><div><strong>NFA</strong><pre>#states
+s
+f
+#initial
+s
+#accepting
+f
+#alphabet
+a
+b
+#transitions
+s:a&gt;s,f
+f:b&gt;f</pre></div></div></details>
+      <button id="create" class="primary" type="button">Create Automaton</button>
+      <p id="definition-feedback" class="feedback" role="status">Belum ada mesin. Buat definisi.</p><ul id="definition-errors" class="diagnostics" role="alert" hidden></ul>
+    </section>
+    <div class="right-column">
+      <section class="panel graph" aria-labelledby="graph-title">
+        <h2 id="graph-title">02 Diagram transisi</h2>
+        <div class="toolbar"><button id="zoom-out" type="button" aria-label="Zoom out" disabled>−</button><button id="zoom-in" type="button" aria-label="Zoom in" disabled>+</button><button id="fit" type="button" aria-label="Fit to screen" disabled>Fit</button><span class="helper gestures">Geser kanvas · Seret node · Cubit untuk zoom</span></div>
+        <div class="canvas" role="region" aria-label="Diagram transisi" aria-describedby="graph-message"><div id="graph-mount" hidden></div><div id="graph-placeholder"><strong id="graph-heading">Belum ada diagram</strong><p id="graph-message">Buat definisi FSM yang valid.</p></div></div>
+        <p id="graph-feedback" role="status" class="feedback"></p><ul id="graph-errors" class="diagnostics" hidden></ul><button id="retry" type="button" hidden disabled>Retry Graph</button>
+        <div class="legend" aria-label="Legenda diagram"><span>○ State</span><span>◎ Final</span><span>→ Awal</span><span><i class="active-dot" aria-hidden="true"></i> Aktif</span></div>
+        <details id="graph-equivalent"><summary>Daftar state dan transisi</summary><div id="graph-text"></div></details>
+      </section>
+      <section class="panel simulation" aria-labelledby="sim-title">
+        <h2 id="sim-title">03 Simulasi string</h2>
+        <label for="word">String uji</label><textarea id="word" rows="1" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Kosong = ε" aria-describedby="word-help input-errors"></textarea>
+        <p class="helper" id="word-help">Satu karakter per simbol. Kosong diperbolehkan. Spasi tidak diabaikan.</p><ul id="input-errors" class="diagnostics" role="alert" hidden></ul>
+        <div class="controls" aria-label="Kontrol simulasi"><button id="start" type="button" disabled>Start</button><button id="reset" type="button" disabled>Reset</button><button id="backward" type="button" disabled>Step Backward</button><button id="forward" type="button" disabled>Step Forward</button><button id="run-all" type="button" disabled>Run All</button></div>
+        <div class="progress"><strong id="position">Posisi —</strong><div id="tokens" class="tokens" aria-hidden="true"></div><span id="status" class="status" role="status">—</span></div>
+        <p id="progress-text" class="helper"></p><p id="active" role="status">State aktif: — (belum mulai)</p><p id="status-help" class="helper status-help">Hasil akhir hanya setelah semua simbol dibaca.</p><ul id="operation-errors" class="diagnostics" role="alert" hidden></ul>
+      </section>
+    </div>
+    <p id="startup-error" role="alert" hidden>Aplikasi tidak dapat dimulai. Muat ulang halaman.</p>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

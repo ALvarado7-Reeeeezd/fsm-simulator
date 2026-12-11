@@ -1,0 +1,531 @@
+
+> fsm-simulator@0.5.0 test:native
+> node --test tests/unit/*.test.js tests/integration/*.test.js
+
+TAP version 13
+# {"oracleMachines":17,"wordCount":1007,"prefixCount":5393}
+# Subtest: PROP-CORE-001 independent path oracle and lifecycle invariants
+ok 1 - PROP-CORE-001 independent path oracle and lifecycle invariants
+  ---
+  duration_ms: 131.881608
+  type: 'test'
+  ...
+# Subtest: parser valid DFA
+ok 2 - parser valid DFA
+  ---
+  duration_ms: 3.529502
+  type: 'test'
+  ...
+# Subtest: parser valid NFA
+ok 3 - parser valid NFA
+  ---
+  duration_ms: 0.779554
+  type: 'test'
+  ...
+# Subtest: parser valid CRLF
+ok 4 - parser valid CRLF
+  ---
+  duration_ms: 0.204845
+  type: 'test'
+  ...
+# Subtest: parser valid BOM
+ok 5 - parser valid BOM
+  ---
+  duration_ms: 0.180112
+  type: 'test'
+  ...
+# Subtest: parser valid blank lines
+ok 6 - parser valid blank lines
+  ---
+  duration_ms: 0.333587
+  type: 'test'
+  ...
+# Subtest: parser valid horizontal space
+ok 7 - parser valid horizontal space
+  ---
+  duration_ms: 0.153128
+  type: 'test'
+  ...
+# Subtest: parser valid reordered
+ok 8 - parser valid reordered
+  ---
+  duration_ms: 1.681338
+  type: 'test'
+  ...
+# Subtest: parser valid multiple destinations
+ok 9 - parser valid multiple destinations
+  ---
+  duration_ms: 0.149529
+  type: 'test'
+  ...
+# Subtest: parser rejects lone CR
+ok 10 - parser rejects lone CR
+  ---
+  duration_ms: 0.735994
+  type: 'test'
+  ...
+# Subtest: parser rejects unknown header
+ok 11 - parser rejects unknown header
+  ---
+  duration_ms: 0.843343
+  type: 'test'
+  ...
+# Subtest: parser rejects duplicate
+ok 12 - parser rejects duplicate
+  ---
+  duration_ms: 0.329207
+  type: 'test'
+  ...
+# Subtest: parser rejects missing
+ok 13 - parser rejects missing
+  ---
+  duration_ms: 0.148973
+  type: 'test'
+  ...
+# Subtest: parser rejects empty
+ok 14 - parser rejects empty
+  ---
+  duration_ms: 0.105984
+  type: 'test'
+  ...
+# Subtest: parser rejects outside
+ok 15 - parser rejects outside
+  ---
+  duration_ms: 0.098845
+  type: 'test'
+  ...
+# Subtest: parser rejects markup
+ok 16 - parser rejects markup
+  ---
+  duration_ms: 1.886492
+  type: 'test'
+  ...
+# Subtest: parser rejects long name
+ok 17 - parser rejects long name
+  ---
+  duration_ms: 0.176471
+  type: 'test'
+  ...
+# Subtest: parser rejects multi alphabet
+ok 18 - parser rejects multi alphabet
+  ---
+  duration_ms: 0.161411
+  type: 'test'
+  ...
+# Subtest: parser rejects case header
+ok 19 - parser rejects case header
+  ---
+  duration_ms: 0.103937
+  type: 'test'
+  ...
+# Subtest: parser rejects syntax
+ok 20 - parser rejects syntax
+  ---
+  duration_ms: 0.082968
+  type: 'test'
+  ...
+# Subtest: parser rejects empty RHS
+ok 21 - parser rejects empty RHS
+  ---
+  duration_ms: 0.077344
+  type: 'test'
+  ...
+# Subtest: parser rejects epsilon dollar
+ok 22 - parser rejects epsilon dollar
+  ---
+  duration_ms: 0.073283
+  type: 'test'
+  ...
+# Subtest: parser rejects epsilon literal
+ok 23 - parser rejects epsilon literal
+  ---
+  duration_ms: 0.57012
+  type: 'test'
+  ...
+# Subtest: parser rejects byte limit
+ok 24 - parser rejects byte limit
+  ---
+  duration_ms: 0.826647
+  type: 'test'
+  ...
+# Subtest: parser rejects destination limit
+ok 25 - parser rejects destination limit
+  ---
+  duration_ms: 64.081486
+  type: 'test'
+  ...
+# Subtest: parser source span BOM
+ok 26 - parser source span BOM
+  ---
+  duration_ms: 4.014377
+  type: 'test'
+  ...
+# Subtest: parser diagnostic cap
+ok 27 - parser diagnostic cap
+  ---
+  duration_ms: 1.111715
+  type: 'test'
+  ...
+# Subtest: exact raw byte limit
+ok 28 - exact raw byte limit
+  ---
+  duration_ms: 1.127099
+  type: 'test'
+  ...
+# Subtest: exact written destinations
+ok 29 - exact written destinations
+  ---
+  duration_ms: 46.711145
+  type: 'test'
+  ...
+# Subtest: DFA "01" ACCEPTED
+ok 30 - DFA "01" ACCEPTED
+  ---
+  duration_ms: 3.516657
+  type: 'test'
+  ...
+# Subtest: DFA "0" REJECTED
+ok 31 - DFA "0" REJECTED
+  ---
+  duration_ms: 0.44248
+  type: 'test'
+  ...
+# Subtest: DFA "10" REJECTED
+ok 32 - DFA "10" REJECTED
+  ---
+  duration_ms: 0.461089
+  type: 'test'
+  ...
+# Subtest: NFA "ab" ACCEPTED
+ok 33 - NFA "ab" ACCEPTED
+  ---
+  duration_ms: 0.624296
+  type: 'test'
+  ...
+# Subtest: NFA "ba" REJECTED
+ok 34 - NFA "ba" REJECTED
+  ---
+  duration_ms: 0.278719
+  type: 'test'
+  ...
+# Subtest: DFA "" REJECTED
+ok 35 - DFA "" REJECTED
+  ---
+  duration_ms: 1.464356
+  type: 'test'
+  ...
+# Subtest: NFA "" REJECTED
+ok 36 - NFA "" REJECTED
+  ---
+  duration_ms: 0.364018
+  type: 'test'
+  ...
+# Subtest: DFA "" ACCEPTED
+ok 37 - DFA "" ACCEPTED
+  ---
+  duration_ms: 0.251168
+  type: 'test'
+  ...
+# Subtest: NFA "" ACCEPTED
+ok 38 - NFA "" ACCEPTED
+  ---
+  duration_ms: 0.43364
+  type: 'test'
+  ...
+# Subtest: NFA "aa" ACCEPTED
+ok 39 - NFA "aa" ACCEPTED
+  ---
+  duration_ms: 1.175705
+  type: 'test'
+  ...
+# Subtest: history forward backward run all from middle
+ok 40 - history forward backward run all from middle
+  ---
+  duration_ms: 0.597121
+  type: 'test'
+  ...
+# Subtest: empty active stays empty until final
+ok 41 - empty active stays empty until final
+  ---
+  duration_ms: 0.176349
+  type: 'test'
+  ...
+# Subtest: prefix final not accepted
+ok 42 - prefix final not accepted
+  ---
+  duration_ms: 0.274952
+  type: 'test'
+  ...
+# Subtest: guards do not mutate
+ok 43 - guards do not mutate
+  ---
+  duration_ms: 0.28794
+  type: 'test'
+  ...
+# Subtest: copy tokens revision and snapshots; independent sessions
+ok 44 - copy tokens revision and snapshots; independent sessions
+  ---
+  duration_ms: 1.011238
+  type: 'test'
+  ...
+# Subtest: invalid input never creates session
+ok 45 - invalid input never creates session
+  ---
+  duration_ms: 0.390776
+  type: 'test'
+  ...
+# Subtest: reject unvalidated model and oversized tokens
+ok 46 - reject unvalidated model and oversized tokens
+  ---
+  duration_ms: 0.220114
+  type: 'test'
+  ...
+# Subtest: valid tokens length 2
+ok 47 - valid tokens length 2
+  ---
+  duration_ms: 7.822722
+  type: 'test'
+  ...
+# Subtest: valid tokens length 2
+ok 48 - valid tokens length 2
+  ---
+  duration_ms: 1.427321
+  type: 'test'
+  ...
+# Subtest: valid tokens length 0
+ok 49 - valid tokens length 0
+  ---
+  duration_ms: 1.028495
+  type: 'test'
+  ...
+# Subtest: valid tokens length 2000
+ok 50 - valid tokens length 2000
+  ---
+  duration_ms: 4.07798
+  type: 'test'
+  ...
+# Subtest: illegal input " "
+ok 51 - illegal input " "
+  ---
+  duration_ms: 0.40242
+  type: 'test'
+  ...
+# Subtest: illegal input " a"
+ok 52 - illegal input " a"
+  ---
+  duration_ms: 0.233901
+  type: 'test'
+  ...
+# Subtest: illegal input "a "
+ok 53 - illegal input "a "
+  ---
+  duration_ms: 0.259636
+  type: 'test'
+  ...
+# Subtest: illegal input "c"
+ok 54 - illegal input "c"
+  ---
+  duration_ms: 0.119001
+  type: 'test'
+  ...
+# Subtest: illegal input "A"
+ok 55 - illegal input "A"
+  ---
+  duration_ms: 1.013711
+  type: 'test'
+  ...
+# Subtest: illegal input "😀"
+ok 56 - illegal input "😀"
+  ---
+  duration_ms: 0.757866
+  type: 'test'
+  ...
+# Subtest: illegal input "ε"
+ok 57 - illegal input "ε"
+  ---
+  duration_ms: 0.282557
+  type: 'test'
+  ...
+# Subtest: code point length
+ok 58 - code point length
+  ---
+  duration_ms: 0.645882
+  type: 'test'
+  ...
+# Subtest: empty alphabet
+ok 59 - empty alphabet
+  ---
+  duration_ms: 0.898695
+  type: 'test'
+  ...
+# Subtest: immutable validated tokens
+ok 60 - immutable validated tokens
+  ---
+  duration_ms: 1.420309
+  type: 'test'
+  ...
+# Subtest: validator valid total
+ok 61 - validator valid total
+  ---
+  duration_ms: 3.153449
+  type: 'test'
+  ...
+# Subtest: validator valid NFA
+ok 62 - validator valid NFA
+  ---
+  duration_ms: 0.443339
+  type: 'test'
+  ...
+# Subtest: validator valid empty alphabet
+ok 63 - validator valid empty alphabet
+  ---
+  duration_ms: 0.388761
+  type: 'test'
+  ...
+# Subtest: validator valid empty F
+ok 64 - validator valid empty F
+  ---
+  duration_ms: 0.604565
+  type: 'test'
+  ...
+# Subtest: validator valid duplicate exact
+ok 65 - validator valid duplicate exact
+  ---
+  duration_ms: 0.771317
+  type: 'test'
+  ...
+# Subtest: validator valid deterministic NFA
+ok 66 - validator valid deterministic NFA
+  ---
+  duration_ms: 3.736374
+  type: 'test'
+  ...
+# Subtest: validator valid unreachable
+ok 67 - validator valid unreachable
+  ---
+  duration_ms: 0.348267
+  type: 'test'
+  ...
+# Subtest: validator valid special names
+ok 68 - validator valid special names
+  ---
+  duration_ms: 0.935611
+  type: 'test'
+  ...
+# Subtest: validator rejects empty Q
+ok 69 - validator rejects empty Q
+  ---
+  duration_ms: 2.930392
+  type: 'test'
+  ...
+# Subtest: validator rejects no initial
+ok 70 - validator rejects no initial
+  ---
+  duration_ms: 1.3808
+  type: 'test'
+  ...
+# Subtest: validator rejects two initial
+ok 71 - validator rejects two initial
+  ---
+  duration_ms: 0.318925
+  type: 'test'
+  ...
+# Subtest: validator rejects unknown initial
+ok 72 - validator rejects unknown initial
+  ---
+  duration_ms: 0.237851
+  type: 'test'
+  ...
+# Subtest: validator rejects unknown final
+ok 73 - validator rejects unknown final
+  ---
+  duration_ms: 0.146389
+  type: 'test'
+  ...
+# Subtest: validator rejects duplicate final
+ok 74 - validator rejects duplicate final
+  ---
+  duration_ms: 0.168173
+  type: 'test'
+  ...
+# Subtest: validator rejects unknown source
+ok 75 - validator rejects unknown source
+  ---
+  duration_ms: 0.075466
+  type: 'test'
+  ...
+# Subtest: validator rejects unknown target
+ok 76 - validator rejects unknown target
+  ---
+  duration_ms: 0.060988
+  type: 'test'
+  ...
+# Subtest: validator rejects unknown symbol
+ok 77 - validator rejects unknown symbol
+  ---
+  duration_ms: 0.061128
+  type: 'test'
+  ...
+# Subtest: validator rejects duplicate Q
+ok 78 - validator rejects duplicate Q
+  ---
+  duration_ms: 0.062389
+  type: 'test'
+  ...
+# Subtest: validator rejects duplicate alphabet
+ok 79 - validator rejects duplicate alphabet
+  ---
+  duration_ms: 0.30508
+  type: 'test'
+  ...
+# Subtest: validator rejects partial
+ok 80 - validator rejects partial
+  ---
+  duration_ms: 0.096821
+  type: 'test'
+  ...
+# Subtest: validator rejects multiple
+ok 81 - validator rejects multiple
+  ---
+  duration_ms: 0.086331
+  type: 'test'
+  ...
+# Subtest: validator rejects wrong type
+ok 82 - validator rejects wrong type
+  ---
+  duration_ms: 0.128393
+  type: 'test'
+  ...
+# Subtest: model immutable and ordered
+ok 83 - model immutable and ordered
+  ---
+  duration_ms: 1.283186
+  type: 'test'
+  ...
+# Subtest: state limit boundary
+ok 84 - state limit boundary
+  ---
+  duration_ms: 1.34526
+  type: 'test'
+  ...
+# Subtest: alphabet bound 62 and 63
+ok 85 - alphabet bound 62 and 63
+  ---
+  duration_ms: 0.470437
+  type: 'test'
+  ...
+# Subtest: exact name length and Q alphabet overlap
+ok 86 - exact name length and Q alphabet overlap
+  ---
+  duration_ms: 0.14818
+  type: 'test'
+  ...
+1..86
+# tests 86
+# suites 0
+# pass 86
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 383.839245

@@ -1,0 +1,5 @@
+CSS-SMOKE-360: PASS; scrollWidth=360; canvas={'left': 33, 'right': 327, 'top': 863, 'bottom': 1053, 'width': 294, 'height': 190}; focus={'id': '', 'outline': 'solid'}
+CSS-SMOKE-768: PASS; scrollWidth=768; canvas={'left': 41, 'right': 727, 'top': 837, 'bottom': 1033, 'width': 686, 'height': 196}; focus={'id': '', 'outline': 'solid'}
+CSS-SMOKE-1280: PASS; scrollWidth=1280; canvas={'left': 409, 'right': 1239, 'top': 183, 'bottom': 379, 'width': 830, 'height': 196}; focus={'id': '', 'outline': 'solid'}
+3 responsive viewport checks passed. CSS-only; no JS or Cytoscape loaded.
+css_smoke_exit=0

@@ -1,0 +1,3 @@
+/** Independent explicit path enumeration over fixture triples, no core imports. */
+export function oracle(machine,word){let paths=[[machine.initial]];const trace=[[machine.initial]];for(const a of word){const extended=[];for(const path of paths)for(const [q,s,t] of machine.edges)if(q===path.at(-1)&&a===s)extended.push([...path,t]);paths=extended;trace.push(machine.states.filter(q=>paths.some(p=>p.at(-1)===q)));}return {trace,status:trace.at(-1).some(q=>machine.accepting.includes(q))?'ACCEPTED':'REJECTED'};}
+export function* words(alphabet,max,prefix=''){yield prefix;if(max>0)for(const a of alphabet)yield* words(alphabet,max-1,prefix+a);}

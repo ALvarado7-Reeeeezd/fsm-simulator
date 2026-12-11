@@ -1,0 +1,553 @@
+[
+  {
+    "id": "S01",
+    "asset": "HF-S01-1280",
+    "viewport": 1280,
+    "mode": "initial",
+    "fixture": "A",
+    "word": "",
+    "position": null,
+    "active": null,
+    "status": "—",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S01",
+    "asset": "WF-S01-1280",
+    "viewport": 1280,
+    "mode": "initial",
+    "fixture": "A",
+    "word": "",
+    "position": null,
+    "active": null,
+    "status": "—",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S02",
+    "asset": "HF-S02-1280",
+    "viewport": 1280,
+    "mode": "ready",
+    "fixture": "A",
+    "word": "01",
+    "position": 0,
+    "active": null,
+    "status": "READY",
+    "enabled": [
+      "Start"
+    ],
+    "disabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S02",
+    "asset": "WF-S02-1280",
+    "viewport": 1280,
+    "mode": "ready",
+    "fixture": "A",
+    "word": "01",
+    "position": 0,
+    "active": null,
+    "status": "READY",
+    "enabled": [
+      "Start"
+    ],
+    "disabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "HF-S03-1280",
+    "viewport": 1280,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "WF-S03-1280",
+    "viewport": 1280,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S04",
+    "asset": "HF-S04-1280",
+    "viewport": 1280,
+    "mode": "accepted",
+    "fixture": "A",
+    "word": "01",
+    "position": 2,
+    "active": [
+      "q1"
+    ],
+    "status": "ACCEPTED",
+    "enabled": [
+      "Reset",
+      "Step Backward"
+    ],
+    "disabled": [
+      "Start",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S04",
+    "asset": "WF-S04-1280",
+    "viewport": 1280,
+    "mode": "accepted",
+    "fixture": "A",
+    "word": "01",
+    "position": 2,
+    "active": [
+      "q1"
+    ],
+    "status": "ACCEPTED",
+    "enabled": [
+      "Reset",
+      "Step Backward"
+    ],
+    "disabled": [
+      "Start",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S05",
+    "asset": "HF-S05-1280",
+    "viewport": 1280,
+    "mode": "rejected",
+    "fixture": "A",
+    "word": "10",
+    "position": 2,
+    "active": [
+      "q0"
+    ],
+    "status": "REJECTED",
+    "enabled": [
+      "Reset",
+      "Step Backward"
+    ],
+    "disabled": [
+      "Start",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S05",
+    "asset": "WF-S05-1280",
+    "viewport": 1280,
+    "mode": "rejected",
+    "fixture": "A",
+    "word": "10",
+    "position": 2,
+    "active": [
+      "q0"
+    ],
+    "status": "REJECTED",
+    "enabled": [
+      "Reset",
+      "Step Backward"
+    ],
+    "disabled": [
+      "Start",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S06",
+    "asset": "HF-S06-1280",
+    "viewport": 1280,
+    "mode": "definition",
+    "fixture": "A",
+    "word": "01",
+    "position": null,
+    "active": null,
+    "status": "—",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S06",
+    "asset": "WF-S06-1280",
+    "viewport": 1280,
+    "mode": "definition",
+    "fixture": "A",
+    "word": "01",
+    "position": null,
+    "active": null,
+    "status": "—",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S07",
+    "asset": "HF-S07-1280",
+    "viewport": 1280,
+    "mode": "input",
+    "fixture": "A",
+    "word": "2",
+    "position": null,
+    "active": null,
+    "status": "INPUT ERROR",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S07",
+    "asset": "WF-S07-1280",
+    "viewport": 1280,
+    "mode": "input",
+    "fixture": "A",
+    "word": "2",
+    "position": null,
+    "active": null,
+    "status": "INPUT ERROR",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S08",
+    "asset": "HF-S08-1280",
+    "viewport": 1280,
+    "mode": "grapherror",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset"
+    ],
+    "disabled": [
+      "Start",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S08",
+    "asset": "WF-S08-1280",
+    "viewport": 1280,
+    "mode": "grapherror",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset"
+    ],
+    "disabled": [
+      "Start",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S09",
+    "asset": "HF-S09-1280",
+    "viewport": 1280,
+    "mode": "running",
+    "fixture": "B",
+    "word": "ba",
+    "position": 1,
+    "active": [],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S10",
+    "asset": "HF-S10-1280",
+    "viewport": 1280,
+    "mode": "running",
+    "fixture": "A",
+    "word": "10",
+    "position": 1,
+    "active": [
+      "q1"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S11",
+    "asset": "HF-S11-1280",
+    "viewport": 1280,
+    "mode": "accepted",
+    "fixture": "A+",
+    "word": "",
+    "position": 0,
+    "active": [
+      "q0"
+    ],
+    "status": "ACCEPTED",
+    "enabled": [
+      "Reset"
+    ],
+    "disabled": [
+      "Start",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S12",
+    "asset": "HF-S12-1280",
+    "viewport": 1280,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 0,
+    "active": [
+      "s"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start",
+      "Step Backward"
+    ]
+  },
+  {
+    "id": "S13",
+    "asset": "HF-S13-1280",
+    "viewport": 1280,
+    "mode": "dirty",
+    "fixture": "A",
+    "word": "01",
+    "position": null,
+    "active": null,
+    "status": "—",
+    "enabled": [],
+    "disabled": [
+      "Start",
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S14",
+    "asset": "HF-S14-1280",
+    "viewport": 1280,
+    "mode": "rejected",
+    "fixture": "B",
+    "word": "ba",
+    "position": 2,
+    "active": [],
+    "status": "REJECTED",
+    "enabled": [
+      "Reset",
+      "Step Backward"
+    ],
+    "disabled": [
+      "Start",
+      "Step Forward",
+      "Run All"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "HF-S03-360",
+    "viewport": 360,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "WF-S03-360",
+    "viewport": 360,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "HF-S03-768",
+    "viewport": 768,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  },
+  {
+    "id": "S03",
+    "asset": "WF-S03-768",
+    "viewport": 768,
+    "mode": "running",
+    "fixture": "B",
+    "word": "abb",
+    "position": 1,
+    "active": [
+      "s",
+      "f"
+    ],
+    "status": "RUNNING",
+    "enabled": [
+      "Reset",
+      "Step Backward",
+      "Step Forward",
+      "Run All"
+    ],
+    "disabled": [
+      "Start"
+    ]
+  }
+]

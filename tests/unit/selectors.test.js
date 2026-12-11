@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {test} from '../fixtures/test-api.js';
+import {A,model,unwrap} from '../fixtures/machines.js';
+import {startSimulation,stepForward,runAll} from '../../src/core/simulation.js';
+import {deriveControlState,deriveViewState} from '../../src/app/selectors.js';
+const rev={model:2,input:1};
+const state=(patch={})=>({selectedType:'DFA',rawDefinition:'raw',rawInput:'01',definitionStatus:'VALID',model:model(A),modelRevision:2,inputRevision:1,renderEpoch:1,graphRevision:2,graphStatus:'READY',validatedTokens:Object.freeze(['0','1']),session:null,definitionDiagnostics:[],inputDiagnostics:[],graphDiagnostics:[],operationDiagnostics:[],...patch});
+const flags=s=>{const {start,reset,forward,backward,runAll}=deriveControlState(s);return [start,reset,forward,backward,runAll];};
+test('SEL-01 ready no session',()=>assert.deepEqual(flags(state()),[true,false,false,false,false]));
+test('SEL-02 pending, loading, error, stale revision guard',()=>{for(const p of [{graphStatus:'PENDING'},{graphStatus:'LOADING'},{graphStatus:'ERROR'},{graphRevision:1},{model:null},{validatedTokens:null}])assert.deepEqual(flags(state(p)),[false,false,false,false,false]);});
+test('SEL-03 full cursor matrix',()=>{const s=state();s.session=unwrap(startSimulation(s.model,s.validatedTokens,rev));assert.deepEqual(flags(s),[false,true,true,false,true]);unwrap(stepForward(s.session,rev));assert.deepEqual(flags(s),[false,true,true,true,true]);unwrap(runAll(s.session,rev));assert.deepEqual(flags(s),[false,true,false,true,false]);assert.deepEqual(flags({...s,graphStatus:'ERROR'}),[false,true,false,false,false]);});
+test('SEL-04 empty word final',()=>{const s=state({validatedTokens:[]});s.session=unwrap(startSimulation(s.model,[],rev));assert.equal(deriveViewState(s).status,'REJECTED');assert.deepEqual(flags(s),[false,true,false,false,false]);});
+test('SEL-05 projection purity and no mutable diagnostics alias',()=>{const s=state({inputDiagnostics:[{code:'TEST',message:'original'}],validatedTokens:null});Object.freeze(s);const a=deriveViewState(s),b=deriveViewState(s);assert.deepEqual(a,b);assert.throws(()=>{a.inputDiagnostics[0].message='changed';},TypeError);assert.equal(s.inputDiagnostics[0].message,'original');assert.equal(a.status,'INPUT ERROR');assert.equal(a.position,null);});
+test('SEL-06 progress from actual snapshot',()=>{const s=state();s.session=unwrap(startSimulation(s.model,s.validatedTokens,rev));unwrap(stepForward(s.session,rev));const v=deriveViewState(s);assert.deepEqual(v.consumed,['0']);assert.deepEqual(v.unconsumed,['1']);assert.equal(v.nextSymbol,'1');assert.equal(v.status,'RUNNING');assert.deepEqual(v.activeStates,['q0']);assert.equal('session' in v,false);});

@@ -1,0 +1,7 @@
+
+> fsm-simulator@0.5.0 benchmark
+> node tests/benchmark.js
+
+{"name":"small","states":2,"triples":4,"tokens":100,"reps":30,"medianMs":0.24711500000000086,"p95Ms":1.518385000000002}
+{"name":"medium","states":20,"triples":400,"tokens":500,"reps":20,"medianMs":7.708391000000006,"p95Ms":11.339765999999997}
+{"name":"near-limit","states":100,"triples":10000,"tokens":2000,"reps":5,"medianMs":536.024298,"p95Ms":541.775283}

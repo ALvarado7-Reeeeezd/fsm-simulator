@@ -1,0 +1,23 @@
+syntax OK src/core/limits.js
+syntax OK src/core/model.js
+syntax OK src/core/parser.js
+syntax OK src/core/simulation.js
+syntax OK src/core/tokenizer.js
+syntax OK src/core/validator.js
+syntax OK tests/benchmark.js
+syntax OK tests/demo.js
+syntax OK tests/fixtures/machines.js
+syntax OK tests/fixtures/oracle.js
+syntax OK tests/fixtures/test-api.js
+syntax OK tests/integration/core.test.js
+syntax OK tests/integration/stage04.test.js
+syntax OK tests/performance/stage04-core-benchmark.js
+syntax OK tests/unit/parser.test.js
+syntax OK tests/unit/simulation.test.js
+syntax OK tests/unit/tokenizer.test.js
+syntax OK tests/unit/validator.test.js
+syntax OK vitest.config.js
+final-baseline-sha256.txt: 30/30 hashes match
+rev04-source-sha256.txt: 71/71 hashes match
+48/48 traceability rows, 13 columns, all Full application AC/TC Not Executed
+No frontend/controller/renderer/deployment files added; package-lock absent

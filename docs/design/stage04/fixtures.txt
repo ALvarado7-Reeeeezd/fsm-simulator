@@ -1,0 +1,31 @@
+Fixture A (DFA)
+#states
+q0
+q1
+#initial
+q0
+#accepting
+q1
+#alphabet
+0
+1
+#transitions
+q0:0>q0
+q0:1>q1
+q1:0>q0
+q1:1>q1
+
+Fixture B (NFA)
+#states
+s
+f
+#initial
+s
+#accepting
+f
+#alphabet
+a
+b
+#transitions
+s:a>s,f
+f:b>f

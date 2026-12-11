@@ -1,0 +1,5 @@
+node=v22.16.0
+npm=10.9.2
+chromium=Chromium 144.0.7559.96 built on Debian GNU/Linux 13 (trixie)
+python-playwright=1.57.0
+npm_registry=https://registry.npmjs.org/

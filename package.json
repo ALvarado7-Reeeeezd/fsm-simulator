@@ -1,0 +1,27 @@
+{
+  "name": "fsm-simulator",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12 <23"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:native": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "demo": "node tests/demo.js",
+    "benchmark": "node tests/benchmark.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "cytoscape": "3.35.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "@playwright/test": "1.65.2"
+  }
+}

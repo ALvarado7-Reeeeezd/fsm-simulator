@@ -1,0 +1,4 @@
+Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///tmp/stage07-file-browser/index.html
+Call log:
+  - navigating to "file:///tmp/stage07-file-browser/index.html", waiting until "load"
+

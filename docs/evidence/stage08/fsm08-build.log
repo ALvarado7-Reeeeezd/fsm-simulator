@@ -1,0 +1,5 @@
+
+> fsm-simulator@0.7.0 build
+> vite build
+
+sh: 1: vite: not found

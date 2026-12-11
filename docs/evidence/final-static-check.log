@@ -1,0 +1,21 @@
+v22.16.0
+10.9.2
+Linux 6.18.64 x86_64
+Syntax OK: src/core/limits.js
+Syntax OK: src/core/model.js
+Syntax OK: src/core/parser.js
+Syntax OK: src/core/simulation.js
+Syntax OK: src/core/tokenizer.js
+Syntax OK: src/core/validator.js
+Syntax OK: tests/benchmark.js
+Syntax OK: tests/demo.js
+Syntax OK: tests/fixtures/machines.js
+Syntax OK: tests/fixtures/oracle.js
+Syntax OK: tests/fixtures/test-api.js
+Syntax OK: tests/unit/parser.test.js
+Syntax OK: tests/unit/simulation.test.js
+Syntax OK: tests/unit/tokenizer.test.js
+Syntax OK: tests/unit/validator.test.js
+Syntax OK: tests/integration/core.test.js
+Syntax OK: vitest.config.js
+Manifest JSON OK

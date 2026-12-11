@@ -1,0 +1,39 @@
+{
+  "available": {
+    "02-Reference-Feature-Inventory.md": "b7380333d83d173eb3a6d906e8a8f34c25a731e77a2aa2c23a90f0631da918b5",
+    "02-FSM-Input-Format-Analysis.md": "da9ebc20dfc0476c3b752f0a042e986760a92bddbc9d66fc716bb7f9d6560d7e",
+    "02-Requirement-Coverage-and-Gap-Analysis.md": "3a11e6929a5a9e865e9733b4ac5d1eb088784e8df449cd364e64be7e2a8cad54",
+    "03-Project-Handover.md": "edb97fbec2fb588fd63c3dc5dc02a68413101b0c60c9ccac4294538fb334c211",
+    "02-Reference-Test-Report.md": "642e461d01054028cb019d110fd7b84bcb5cf7c059bdfb5c400d7a1534b4dfb6",
+    "02-Reference-Application-Analysis.md": "d0bc92e7d11da29fe69865856c2e24ea235323091018bbbc427cdbd08ae5a4a4",
+    "01-Requirements-Traceability-Matrix.md": "803e672898fbfcc0a926f64f459a6507b46c1f748fcd99f4b86b70af5b9fb3e2",
+    "03-FSM-Data-Model-and-Input-Grammar.md": "451d8d6c2436487592bf26abc5c08174e2357ee57d0f32d59877859e1a8c7614",
+    "02-Reference-Analysis-Audit.md": "2f3bf0edc184218bba05d8ee5d942b841434f16d650168bcd7314d4d1dbd0eee",
+    "03-Project-Structure-and-Module-Contracts.md": "586157740fda0ac70c8a222852e8e5998f45a3ad45c96781b58fe496e892536f",
+    "01-Master-Requirements-Checklist.md": "16240da3950030056655d69ed3794f59fa7c1f7f6382452639c65a442f3ab9e3",
+    "02-Feature-Adoption-and-Decision-Register.md": "4a53060d558c09beec459fc96fbd6415f999f0f7e5cfa13e0c04bcce61901206",
+    "02-Project-Handover.md": "4723bef49cfa7be3cae33d866783d8b631366d3826a5f4d4f9e10225f20f0c7c",
+    "03-System-Design-and-Architecture.md": "8013d36dce89bbe419ee0961c47b70cf0d40d2cc2f489dc680e7439b8d97dbcc",
+    "02-UI-UX-Benchmarking.md": "88c2aa6aa0bf78f070245be6f66a660c963c1515e454143f9468fa0a73460df2",
+    "02-Simulation-Behavior-Analysis.md": "3ea015f684ce029e354cadbeb85c9f976e420aaafb3d4ae3a0bdeaec3abfe904",
+    "03-Graph-Visualization-and-UI-Integration.md": "419f3549a3cc5da5668d66c749b9643e9fcc0949f9e49436a715d841edcb95bf",
+    "03-Requirements-to-Design-Traceability-Matrix.md": "4108bf67b5d5712b88fbc4a60f5b867840ca282ee732209f88d4183477e79de9",
+    "01-Requirement-Audit.md": "d821783072ae35d46a68eee033c0b7b403b6235ad9eff90d53e4a2f783ad2d6d",
+    "03-Implementation-Roadmap-and-Design-Audit.md": "ea6dcf7453c0d869fbd33e62fe2bb51f506b6be04a96f8d550bd57b58a167c12",
+    "01-Project-Handover.md": "8a8a73d178d7a6c789232b69011d4abe879a031163303498e442b60a1b4dc76d",
+    "03-FSM-Algorithms-and-Simulation-Engine.md": "e8c22772cf82af97a0cacc73ea4042ace43e9d1d4606d02034b482a50ab429a9",
+    "01-SRS.md": "46c427aca896d27d8fe113cb8d95d59cbb01e0af001378c036f35164c42d71ed",
+    "03-Technology-Stack-and-ADR.md": "e7c5d12077514d9d09216742a31c54d49ffcf7cfed43dc29260678c4c57d20d5",
+    "03-Testing-Security-and-Performance-Architecture.md": "a9f042123a9dfaf680b0968bcf3220999bd33a7c6e999b7d494d24b247ff8405"
+  },
+  "missing": [],
+  "pdf_sha256": "2e758e599646613cc577d266baf23a2f317e2a5122008b39575a5a2c767a4f6a",
+  "source_coverage": {
+    "stage_01_documents": 5,
+    "stage_02_documents": 10,
+    "stage_03_documents": 10,
+    "total_stage_01_to_03_documents": 25,
+    "status": "complete_and_reviewed_v1.2"
+  },
+  "revision": "Stage 04 v1.2 — reconciled 10 Dec 2026"
+}

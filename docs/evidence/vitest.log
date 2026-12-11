@@ -1,0 +1,5 @@
+
+> fsm-simulator@0.5.0 test
+> vitest run
+
+sh: 1: vitest: not found

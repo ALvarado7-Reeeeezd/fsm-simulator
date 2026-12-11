@@ -1,0 +1,6 @@
+import {test} from '../fixtures/test-api.js';import assert from 'node:assert/strict';import {tokenizeInput as tokenize,validateInput} from '../../src/core/tokenizer.js';import {A,B,model,unwrap} from '../fixtures/machines.js';
+for(const [raw,m] of [['01',A],['ab',B],['',A],['0'.repeat(2000),A]])test('valid tokens length '+raw.length,()=>{const t=unwrap(tokenize(raw));assert.deepEqual(unwrap(validateInput(t,model(m))),Array.from(raw));});
+for(const raw of [' ',' a','a ','c','A','😀','ε'])test('illegal input '+JSON.stringify(raw),()=>{const r=validateInput(unwrap(tokenize(raw)),model(B));assert.equal(r.ok,false);assert.equal(r.diagnostics[0].code,'INPUT_SYMBOL');assert.equal(r.diagnostics[0].tokenIndex,raw.startsWith('a')?2:1);});
+test('code point length',()=>{assert.equal(unwrap(tokenize('😀'.repeat(2000))).length,2000);assert.equal(tokenize('😀'.repeat(2001)).diagnostics[0].code,'RESOURCE_LIMIT');});
+test('empty alphabet',()=>{const m=model({...A,alphabet:[],edges:[]});assert.equal(validateInput([],m).ok,true);assert.equal(validateInput(['0'],m).ok,false);});
+test('immutable validated tokens',()=>{const t=['a'];const safe=unwrap(validateInput(t,model(B)));t[0]='b';assert.deepEqual(safe,['a']);assert.throws(()=>safe.push('b'));});

@@ -1,0 +1,190 @@
+TAP version 13
+# Subtest: APP-01 real DFA create without renderer is PENDING
+ok 1 - APP-01 real DFA create without renderer is PENDING
+  ---
+  duration_ms: 4.181722
+  type: 'test'
+  ...
+# Subtest: APP-02 real NFA model branching
+ok 2 - APP-02 real NFA model branching
+  ---
+  duration_ms: 0.940538
+  type: 'test'
+  ...
+# Subtest: APP-03 incomplete DFA invalidates prior model
+ok 3 - APP-03 incomplete DFA invalidates prior model
+  ---
+  duration_ms: 0.949832
+  type: 'test'
+  ...
+# Subtest: APP-04 raw input whitespace illegal, not rejection
+ok 4 - APP-04 raw input whitespace illegal, not rejection
+  ---
+  duration_ms: 0.423004
+  type: 'test'
+  ...
+# Subtest: APP-05 edit definition clears session and graph, preserves input
+ok 5 - APP-05 edit definition clears session and graph, preserves input
+  ---
+  duration_ms: 0.287143
+  type: 'test'
+  ...
+# Subtest: APP-06 edit input preserves graph/model and increments revision
+ok 6 - APP-06 edit input preserves graph/model and increments revision
+  ---
+  duration_ms: 0.30522
+  type: 'test'
+  ...
+# Subtest: APP-07 change type explicit, not auto convert
+ok 7 - APP-07 change type explicit, not auto convert
+  ---
+  duration_ms: 0.421552
+  type: 'test'
+  ...
+# Subtest: APP-08 DFA trace, final prefix, backward, run all and reset
+ok 8 - APP-08 DFA trace, final prefix, backward, run all and reset
+  ---
+  duration_ms: 0.547568
+  type: 'test'
+  ...
+# Subtest: APP-09 NFA branch and accepting history
+ok 9 - APP-09 NFA branch and accepting history
+  ---
+  duration_ms: 1.464691
+  type: 'test'
+  ...
+# Subtest: APP-10 NFA empty set remains RUNNING until end
+ok 10 - APP-10 NFA empty set remains RUNNING until end
+  ---
+  duration_ms: 0.499937
+  type: 'test'
+  ...
+# Subtest: APP-11 empty input accepted and rejected immediately
+ok 11 - APP-11 empty input accepted and rejected immediately
+  ---
+  duration_ms: 0.416484
+  type: 'test'
+  ...
+# Subtest: APP-12 graph update failure preserves snapshot and retry restores highlight
+ok 12 - APP-12 graph update failure preserves snapshot and retry restores highlight
+  ---
+  duration_ms: 0.330848
+  type: 'test'
+  ...
+# Subtest: APP-13 stale asynchronous render ignored after model edit
+ok 13 - APP-13 stale asynchronous render ignored after model edit
+  ---
+  duration_ms: 0.241386
+  type: 'test'
+  ...
+# Subtest: APP-14 async success after input edit uses current revision
+ok 14 - APP-14 async success after input edit uses current revision
+  ---
+  duration_ms: 0.285462
+  type: 'test'
+  ...
+# Subtest: APP-15 graph exception is distinct from language rejection
+ok 15 - APP-15 graph exception is distinct from language rejection
+  ---
+  duration_ms: 0.246304
+  type: 'test'
+  ...
+# Subtest: APP-16 repeat Create increments revision and discards session
+ok 16 - APP-16 repeat Create increments revision and discards session
+  ---
+  duration_ms: 0.213175
+  type: 'test'
+  ...
+# Subtest: APP-17 malformed operations do not mutate model
+ok 17 - APP-17 malformed operations do not mutate model
+  ---
+  duration_ms: 0.215949
+  type: 'test'
+  ...
+# Subtest: APP-18 resource and markup diagnostics
+ok 18 - APP-18 resource and markup diagnostics
+  ---
+  duration_ms: 0.777888
+  type: 'test'
+  ...
+# Subtest: APP-19 graph callback stale after recreate
+ok 19 - APP-19 graph callback stale after recreate
+  ---
+  duration_ms: 0.35227
+  type: 'test'
+  ...
+# Subtest: APP-20 runtime graph failure and Reset preserve raw data
+ok 20 - APP-20 runtime graph failure and Reset preserve raw data
+  ---
+  duration_ms: 0.241206
+  type: 'test'
+  ...
+# Subtest: APP-21 reentrant event guarded and destroy cancels callbacks
+ok 21 - APP-21 reentrant event guarded and destroy cancels callbacks
+  ---
+  duration_ms: 0.200205
+  type: 'test'
+  ...
+# Subtest: APP-22 graph visual controls blocked without renderer
+ok 22 - APP-22 graph visual controls blocked without renderer
+  ---
+  duration_ms: 0.266374
+  type: 'test'
+  ...
+# Subtest: APP-23 failed graph clear blocks readiness but preserves valid model
+ok 23 - APP-23 failed graph clear blocks readiness but preserves valid model
+  ---
+  duration_ms: 0.297669
+  type: 'test'
+  ...
+# Subtest: APP-24 async render rejection and stale error after destroy
+ok 24 - APP-24 async render rejection and stale error after destroy
+  ---
+  duration_ms: 0.245192
+  type: 'test'
+  ...
+# Subtest: SEL-01 ready no session
+ok 25 - SEL-01 ready no session
+  ---
+  duration_ms: 2.46618
+  type: 'test'
+  ...
+# Subtest: SEL-02 pending, loading, error, stale revision guard
+ok 26 - SEL-02 pending, loading, error, stale revision guard
+  ---
+  duration_ms: 1.151018
+  type: 'test'
+  ...
+# Subtest: SEL-03 full cursor matrix
+ok 27 - SEL-03 full cursor matrix
+  ---
+  duration_ms: 0.673694
+  type: 'test'
+  ...
+# Subtest: SEL-04 empty word final
+ok 28 - SEL-04 empty word final
+  ---
+  duration_ms: 0.3254
+  type: 'test'
+  ...
+# Subtest: SEL-05 projection purity and no mutable diagnostics alias
+ok 29 - SEL-05 projection purity and no mutable diagnostics alias
+  ---
+  duration_ms: 0.595239
+  type: 'test'
+  ...
+# Subtest: SEL-06 progress from actual snapshot
+ok 30 - SEL-06 progress from actual snapshot
+  ---
+  duration_ms: 0.356916
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 89.398874

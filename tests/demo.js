@@ -1,0 +1,2 @@
+import {A,B,model,unwrap} from './fixtures/machines.js';import {tokenizeInput,validateInput} from '../src/core/tokenizer.js';import * as S from '../src/core/simulation.js';
+for(const [m,w] of [[A,'01'],[B,'ab'],[B,'ba']]){const mm=model(m),r={model:1,input:1},t=unwrap(validateInput(unwrap(tokenizeInput(w)),mm)),s=unwrap(S.startSimulation(mm,t,r));console.log(m.type,w,JSON.stringify(S.getSnapshot(s)));for(const _ of t){unwrap(S.stepForward(s,r));console.log(JSON.stringify(S.getSnapshot(s)));}}
