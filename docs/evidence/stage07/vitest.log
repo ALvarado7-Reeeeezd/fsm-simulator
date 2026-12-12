@@ -1,6 +1,0 @@
-
-> fsm-simulator@0.7.0 test
-> vitest run
-
-sh: 1: vitest: not found
-vitest_exit=127

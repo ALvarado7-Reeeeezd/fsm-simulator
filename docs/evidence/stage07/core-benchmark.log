@@ -1,8 +1,0 @@
-
-> fsm-simulator@0.7.0 benchmark
-> node tests/benchmark.js
-
-{"name":"small","states":2,"triples":4,"tokens":100,"reps":30,"medianMs":0.16222599999999687,"p95Ms":0.6363539999999972}
-{"name":"medium","states":20,"triples":400,"tokens":500,"reps":20,"medianMs":6.326667999999998,"p95Ms":10.091833999999999}
-{"name":"near-limit","states":100,"triples":10000,"tokens":2000,"reps":5,"medianMs":421.971639,"p95Ms":453.101047}
-core_benchmark_exit=0

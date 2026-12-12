@@ -3,3 +3,12 @@ dist/
 coverage/
 playwright-report/
 test-results/
+.netlify/
+
+.env
+.env.*
+!.env.example
+
+*.log
+qa-final-run.txt
+memory-profile-results.jsonl
