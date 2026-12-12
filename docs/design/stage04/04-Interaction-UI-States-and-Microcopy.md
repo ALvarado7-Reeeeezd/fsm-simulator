@@ -45,7 +45,7 @@ UI state matrix: kondisi visual bukan enum baru. Multiple/empty active adalah va
 Bahasa: Indonesia untuk panduan, pesan, judul panel; English fixed labels untuk DFA/NFA, Create Automaton, Start, Reset, Step Forward, Step Backward, Run All, READY/RUNNING/ACCEPTED/REJECTED/INPUT ERROR, Retry Graph. Tidak mencampur terjemahan kontrol secara berubah-ubah. Error menggunakan teks persisten dan ikon !; status akhir teks besar/label, hijau check untuk accepted, merah cross untuk rejected, input error red ! di input, bukan hasil; graph error banner warning/neutral dan tindakan retry. Semua simbol/label dapat terbaca tanpa warna.
 | Context | Microcopy / behavior |
 | --- | --- |
-| Header | FSM Simulator — Teori Bahasa dan Otomata / Workspace |
+| Header | FSM Simulator — Teori Graf dan Otomata / Project |
 | Type | Tipe mesin · DFA: tepat satu tujuan setiap pasangan state–simbol. NFA: boleh beberapa tujuan atau tidak ada. |
 | Editor | Definisi FSM · Tulis #states, #initial, … |
 | Guide title | Panduan sintaks (5 bagian) |

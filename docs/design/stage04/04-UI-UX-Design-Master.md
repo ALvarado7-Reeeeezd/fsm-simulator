@@ -98,7 +98,7 @@ Flow DFA dan NFA berbeda pada validator: DFA total satu tujuan/pair; NFA set dan
 | A Modern Educational Tool | Terang, mudah belajar, ringan | Potensi ruang graf kalah dari konten panduan | Adopsi clarity |
 | B Professional Developer Workspace | Efisien bagi mahir, dense editor | Cognitive load pemula dan mobile lebih tinggi | Adopsi workspace |
 | C Interactive Automata Laboratory | Graf dan kontrol satu area, pembelajaran langkah, hierarki kuat | Perlu koordinasi grid dan responsive | Rekomendasi: C, light theme |
-Evaluasi kualitatif: C memberi keterbacaan, discoverability, responsivitas dan kualitas portofolio yang baik tanpa framework; B lebih padat, A lebih edukatif tetapi kurang graf-sentris. Accessibility bergantung token, teks, keyboard bukan tema saja. Tidak ada dark toggle, gradient, glassmorphism, sidebar atau marketing hero. Logo original dua lingkaran dan panah, nama FSM Simulator; tagline opsional “Teori Bahasa dan Otomata / Workspace”. Tone profesional edukatif Indonesia dengan istilah Inggris kontrak. Simbol Q, Σ, δ, q₀, F, ∅, ε dalam guide; tidak diinput jika grammar melarang.
+Evaluasi kualitatif: C memberi keterbacaan, discoverability, responsivitas dan kualitas portofolio yang baik tanpa framework; B lebih padat, A lebih edukatif tetapi kurang graf-sentris. Accessibility bergantung token, teks, keyboard bukan tema saja. Tidak ada dark toggle, gradient, glassmorphism, sidebar atau marketing hero. Logo original dua lingkaran dan panah, nama FSM Simulator; tagline opsional “Teori Graf dan Otomata / Project”. Tone profesional edukatif Indonesia dengan istilah Inggris kontrak. Simbol Q, Σ, δ, q₀, F, ∅, ε dalam guide; tidak diinput jika grammar melarang.
 ## I/J/S. Layout dan responsive
 Alternatif three-panel satu baris terlalu sempit untuk graf pada 1280, dua kolom sama lebar menyia-nyiakan graf, graf dan editor berdampingan + simulasi full width memisahkan kontrol dari graf. Pilih editor kiri 352 px; graf dan simulator bertumpuk kanan; stack semua pada <1024 px. Tidak ada sticky yang menutup fokus atau graf; page scroll alami. DOM dan visual order konsisten.
 | Spec | Desktop ≥1024 (1280) | Tablet 600–1023 (768) | Mobile 360–599 (360) |
@@ -328,7 +328,7 @@ UI state matrix: kondisi visual bukan enum baru. Multiple/empty active adalah va
 Bahasa: Indonesia untuk panduan, pesan, judul panel; English fixed labels untuk DFA/NFA, Create Automaton, Start, Reset, Step Forward, Step Backward, Run All, READY/RUNNING/ACCEPTED/REJECTED/INPUT ERROR, Retry Graph. Tidak mencampur terjemahan kontrol secara berubah-ubah. Error menggunakan teks persisten dan ikon !; status akhir teks besar/label, hijau check untuk accepted, merah cross untuk rejected, input error red ! di input, bukan hasil; graph error banner warning/neutral dan tindakan retry. Semua simbol/label dapat terbaca tanpa warna.
 | Context | Microcopy / behavior |
 | --- | --- |
-| Header | FSM Simulator — Teori Bahasa dan Otomata / Workspace |
+| Header | FSM Simulator — Teori Graf dan Otomata / Project |
 | Type | Tipe mesin · DFA: tepat satu tujuan setiap pasangan state–simbol. NFA: boleh beberapa tujuan atau tidak ada. |
 | Editor | Definisi FSM · Tulis #states, #initial, … |
 | Guide title | Panduan sintaks (5 bagian) |
